@@ -6,4 +6,4 @@ O portal é o melhor portal de Garotas de Programa do estado do Rio de Janeiro, 
 
 Garotas de Programa por bairros no Rio de Janeiro, Ipanema, Recreio, Barra, Leblon, Centro e muitos outros. Todas as anunciantes tem suas fotos e telefones divulgados por ela. Não perca seu tempo em outro site, pensou em escolher uma Acompanhante de luxo.
 
-Quer conhecer o site de [Acompanhantes Rio de Janeiro](http://www.escortsclub.com.br) escortsclub faça uma visita e veja o que você esta perdendo em não acessar http://www.escortsclub.com.br
+Quer conhecer o site de [Acompanhantes Rio de Janeiro](http://www.escortsclub.com.br/acompanhantes/rio-de-janeiro/) escortsclub faça uma visita e veja o que você esta perdendo em não acessar http://www.escortsclub.com.br
